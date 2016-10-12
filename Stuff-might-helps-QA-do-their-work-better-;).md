@@ -20,13 +20,15 @@ Here is a list of useful info that might be added right to the description or in
   It allows us to know if the feature already merged to Master or we need to use some specific branch.
 *Additional comments about that are also appreciated :wink:*
 
-3. Are there some specific details, conditions or limits we need to know? Some basic scenarios of using? Basic scenarios for testing?
+3. Designs. There is nothing to say. It just need to be seen 👀 
+
+4. Are there some specific details, conditions or limits we need to know? Some basic scenarios of using? Basic scenarios for testing?
   *E.g* We can manually trigger "building" and "search" type push notifications only for folder users.
   *E.g* Try to use this script to restart push queues in case pushes stop come to device.
   
   It also might be some recommendations like - please ensure that device received push token before starting testing push notifications or A/B switcher is added to respective menu in Zettingz.
 
-4.  Impact area - is important thing. Especially for the tech tasks such as some framework update or refactoring. Then less functional info we have then more we need to know about this changes, especially! what might be affected.
+5.  Impact area - is important thing. Especially for the tech tasks such as some framework update or refactoring. Then less functional info we have then more we need to know about this changes, especially! what might be affected.
 
 5. It also would be really great to have some high level architecture map for big features that has a lot of separate modules, such as push notifications.
 So if u can to make a simple block-diagram - do it! :)
