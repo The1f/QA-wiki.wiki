@@ -5,9 +5,11 @@
 2. Acceptance criteria - this is minimally required info which **we want to see** in all tickets. Please help us to understand all ideas of stuff implemented here. We need a least a one-two theses.
 *Example:* Push notification is available for list/folder common users. Pro or agent users shouldn't receive pushes.
 
-3. Actual status - Jira is main for QA tool which help us to figure out what is ready for testing, what we should do today and what is expected soon. By default we're taking tasks for testing only from TO-TEST column. So please, don't forget to update status.
+3. Designs. There is nothing to say. It just need to be seen 👀 
 
-4. Release versions and sprint - This two fields from not only sprint and release scope. It's also about our plans and the deadlines. It helps us to understand how many time we have to finish all activities (development, testing, review). We're also using it to define our testing efforts. Define it or ask PM to do that when u file any tasks.
+4. Actual status - Jira is main for QA tool which help us to figure out what is ready for testing, what we should do today and what is expected soon. By default we're taking tasks for testing only from TO-TEST column. So please, don't forget to update status.
+
+5. Release versions and sprint - This two fields from not only sprint and release scope. It's also about our plans and the deadlines. It helps us to understand how many time we have to finish all activities (development, testing, review). We're also using it to define our testing efforts. Define it or ask PM to do that when u file any tasks.
 
 ## Advanced things that might improve testing accuracy and effectiveness.
 
@@ -20,15 +22,13 @@ Here is a list of useful info that might be added right to the description or in
   It allows us to know if the feature already merged to Master or we need to use some specific branch.
 *Additional comments about that are also appreciated :wink:*
 
-3. Designs. There is nothing to say. It just need to be seen 👀 
-
-4. Are there some specific details, conditions or limits we need to know? Some basic scenarios of using? Basic scenarios for testing?
+3. Are there some specific details, conditions or limits we need to know? Some basic scenarios of using? Basic scenarios for testing?
   *E.g* We can manually trigger "building" and "search" type push notifications only for folder users.
   *E.g* Try to use this script to restart push queues in case pushes stop come to device.
   
   It also might be some recommendations like - please ensure that device received push token before starting testing push notifications or A/B switcher is added to respective menu in Zettingz.
 
-5.  Impact area - is important thing. Especially for the tech tasks such as some framework update or refactoring. Then less functional info we have then more we need to know about this changes, especially! what might be affected.
+4.  Impact area - is important thing. Especially for the tech tasks such as some framework update or refactoring. Then less functional info we have then more we need to know about this changes, especially! what might be affected.
 
 5. It also would be really great to have some high level architecture map for big features that has a lot of separate modules, such as push notifications.
 So if u can to make a simple block-diagram - do it! :)
